@@ -10,6 +10,7 @@
 | Van Oord | Golfboeimetingen | 2.0 | Development |
 | HKV | - | - | - |
 | Rijkswaterstaat | MKK-DL | 1.0 | Development |
+| Hoogheemraadschap Noordhollands Kwartier | CrisisPortal | 1.0 | Development |
 
 
 
