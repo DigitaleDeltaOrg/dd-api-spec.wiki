@@ -1,6 +1,6 @@
 The sample below uses the Open Source [RestSharp](https://github.com/restsharp/RestSharp) client and the Open Source [NewtonSoft Json.NET](https://github.com/JamesNK/Newtonsoft.Json) package.
 
-The C# base classes can be found [here]().
+The C# base classes can be found [here](https://github.com/DigitaleDeltaOrg/dd-api-spec/wiki/C%23-Generic-Base-Classes-for-DD-API-2.0).
 
 ```C#
 private static List<T> GetResultInPages<T>(string serviceUri, string requestUri, int pageSize) where T : class, new()
