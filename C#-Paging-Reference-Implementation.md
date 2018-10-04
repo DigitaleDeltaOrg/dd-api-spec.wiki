@@ -1,5 +1,6 @@
 The sample below uses the Open Source [RestSharp](https://github.com/restsharp/RestSharp) client and the Open Source [NewtonSoft Json.NET](https://github.com/JamesNK/Newtonsoft.Json) package.
 
+```C#
 private static List<T> GetResultInPages<T>(string serviceUri, string requestUri, int pageSize) where T : class, new()
 {
 	var list = new List<T>();
@@ -33,6 +34,7 @@ private static List<T> GetResultInPages<T>(string serviceUri, string requestUri,
 
 	return list;
 }
+```
 
 public class BaseListResponse<T> : BaseResponseHeader where T : class, new()
 	{
