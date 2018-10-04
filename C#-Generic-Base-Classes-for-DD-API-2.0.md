@@ -1,3 +1,7 @@
+This page contains implementations of the base classes for the DD-API 2.0 specification in C#.
+
+The code below uses the Open Source [RestSharp](https://github.com/restsharp/RestSharp) client and the Open Source [NewtonSoft Json.NET](https://github.com/JamesNK/Newtonsoft.Json) package.
+
 ```C#
 public class BaseListResponse<T> : BaseResponseHeader where T : class, new()
 {
